@@ -1,0 +1,71 @@
+review_id,brand,product,category,rating,price_inr,review_text,channel
+S001,GlowCare,Vitamin C Serum,Skincare,4,499,The serum feels light and made my skin look brighter after regular use.,Online
+S002,PureLeaf,Gentle Face Wash,Skincare,5,249,Cleans well without making my face dry. Good value for money.,Online
+S003,DermaNest,Daily Sunscreen SPF 50,Skincare,2,399,Very greasy and leaves a white cast. I do not like the texture.,Marketplace
+S004,GlowCare,Vitamin C Serum,Skincare,1,499,The bottle leaked and the product irritated my skin. Disappointed.,Marketplace
+S005,RootRevive,Herbal Hair Oil,Haircare,4,299,Nice fragrance and my hair feels softer after use.,Retail
+S006,SilkDrop,Repair Shampoo,Haircare,3,349,It cleans my hair but the results are average for this price.,Online
+S007,DermaNest,Daily Sunscreen SPF 50,Skincare,1,399,Leaves a heavy white layer and feels sticky in hot weather.,Online
+S008,PureLeaf,Gentle Face Wash,Skincare,5,249,Gentle on sensitive skin and does not cause dryness.,Retail
+S009,RootRevive,Herbal Hair Oil,Haircare,2,299,The smell is too strong and the bottle cap was damaged.,Marketplace
+S010,SilkDrop,Repair Shampoo,Haircare,4,349,Good cleansing and less frizz after a few washes.,Online
+S011,GlowCare,Vitamin C Serum,Skincare,5,499,Absorbs quickly and the packaging is convenient.,Retail
+S012,PureLeaf,Gentle Face Wash,Skincare,2,249,The cleanser did not suit me and made my skin feel tight.,Online
+S013,DermaNest,Daily Sunscreen SPF 50,Skincare,4,399,No irritation and protection feels comfortable for daily use.,Retail
+S014,RootRevive,Herbal Hair Oil,Haircare,1,299,Made my scalp itchy and the fragrance is overpowering.,Online
+S015,SilkDrop,Repair Shampoo,Haircare,5,349,My hair feels smooth and manageable. I would buy it again.,Marketplace
+S016,GlowCare,Vitamin C Serum,Skincare,3,499,Decent serum but I have not noticed a major change yet.,Online
+S017,PureLeaf,Gentle Face Wash,Skincare,4,249,A small amount is enough and it rinses off easily.,Marketplace
+S018,DermaNest,Daily Sunscreen SPF 50,Skincare,2,399,The sunscreen pills under makeup and feels uncomfortable.,Retail
+S019,RootRevive,Herbal Hair Oil,Haircare,5,299,Leaves my hair soft and the price is reasonable.,Online
+S020,SilkDrop,Repair Shampoo,Haircare,1,349,The shampoo dried out my hair and caused more frizz.,Marketplace
+S021,GlowCare,Vitamin C Serum,Skincare,4,499,Light texture and easy to include in my morning routine.,Online
+S022,PureLeaf,Gentle Face Wash,Skincare,1,249,The pump stopped working and customer support did not respond.,Marketplace
+S023,DermaNest,Daily Sunscreen SPF 50,Skincare,5,399,Comfortable finish with no visible white cast on my skin.,Online
+S024,RootRevive,Herbal Hair Oil,Haircare,3,299,The oil is okay but the fragrance is stronger than expected.,Retail
+S025,SilkDrop,Repair Shampoo,Haircare,4,349,Good lather and my hair feels cleaner for longer.,Online
+S026,GlowCare,Vitamin C Serum,Skincare,2,499,The serum caused redness and the results were not worth the price.,Marketplace
+S027,PureLeaf,Gentle Face Wash,Skincare,4,249,Leaves my skin clean and comfortable after washing.,Online
+S028,DermaNest,Daily Sunscreen SPF 50,Skincare,3,399,Average sunscreen. It is acceptable but a little sticky.,Retail
+S029,RootRevive,Herbal Hair Oil,Haircare,4,299,Easy to apply and the bottle is convenient to carry.,Marketplace
+S030,SilkDrop,Repair Shampoo,Haircare,2,349,The fragrance is fine but it made my scalp feel dry.,Online
+S031,GlowCare,Vitamin C Serum,Skincare,5,499,Works well for my routine and feels comfortable on my skin.,Online
+S032,PureLeaf,Gentle Face Wash,Skincare,4,249,Good quality for the price and the packaging is neat.,Marketplace
+S033,DermaNest,Daily Sunscreen SPF 50,Skincare,1,399,Poor results and the product caused irritation for me.,Retail
+S034,RootRevive,Herbal Hair Oil,Haircare,2,299,Too expensive for the results. The texture feels unpleasant.,Online
+S035,SilkDrop,Repair Shampoo,Haircare,3,349,It is an average product. I need more time to judge the results.,Marketplace
+S036,GlowCare,Vitamin C Serum,Skincare,4,499,Easy to use and the product feels gentle.,Retail
+S037,PureLeaf,Gentle Face Wash,Skincare,2,249,The product feels sticky and did not meet my expectations.,Online
+S038,DermaNest,Daily Sunscreen SPF 50,Skincare,5,399,I am satisfied with the quality and would recommend it.,Marketplace
+S039,RootRevive,Herbal Hair Oil,Haircare,5,299,Works well for my routine and feels comfortable on my skin.,Retail
+S040,SilkDrop,Repair Shampoo,Haircare,4,349,Good quality for the price and the packaging is neat.,Online
+S041,GlowCare,Vitamin C Serum,Skincare,1,499,Poor results and the product caused irritation for me.,Marketplace
+S042,PureLeaf,Gentle Face Wash,Skincare,2,249,Too expensive for the results. The texture feels unpleasant.,Retail
+S043,DermaNest,Daily Sunscreen SPF 50,Skincare,3,399,It is an average product. I need more time to judge the results.,Online
+S044,RootRevive,Herbal Hair Oil,Haircare,4,299,Easy to use and the product feels gentle.,Marketplace
+S045,SilkDrop,Repair Shampoo,Haircare,2,349,The product feels sticky and did not meet my expectations.,Retail
+S046,GlowCare,Vitamin C Serum,Skincare,5,499,I am satisfied with the quality and would recommend it.,Online
+S047,PureLeaf,Gentle Face Wash,Skincare,5,249,Works well for my routine and feels comfortable on my skin.,Marketplace
+S048,DermaNest,Daily Sunscreen SPF 50,Skincare,4,399,Good quality for the price and the packaging is neat.,Retail
+S049,RootRevive,Herbal Hair Oil,Haircare,1,299,Poor results and the product caused irritation for me.,Online
+S050,SilkDrop,Repair Shampoo,Haircare,2,349,Too expensive for the results. The texture feels unpleasant.,Marketplace
+S051,GlowCare,Vitamin C Serum,Skincare,3,499,It is an average product. I need more time to judge the results.,Retail
+S052,PureLeaf,Gentle Face Wash,Skincare,4,249,Easy to use and the product feels gentle.,Online
+S053,DermaNest,Daily Sunscreen SPF 50,Skincare,2,399,The product feels sticky and did not meet my expectations.,Marketplace
+S054,RootRevive,Herbal Hair Oil,Haircare,5,299,I am satisfied with the quality and would recommend it.,Retail
+S055,SilkDrop,Repair Shampoo,Haircare,5,349,Works well for my routine and feels comfortable on my skin.,Online
+S056,GlowCare,Vitamin C Serum,Skincare,4,499,Good quality for the price and the packaging is neat.,Marketplace
+S057,PureLeaf,Gentle Face Wash,Skincare,1,249,Poor results and the product caused irritation for me.,Retail
+S058,DermaNest,Daily Sunscreen SPF 50,Skincare,2,399,Too expensive for the results. The texture feels unpleasant.,Online
+S059,RootRevive,Herbal Hair Oil,Haircare,3,299,It is an average product. I need more time to judge the results.,Marketplace
+S060,SilkDrop,Repair Shampoo,Haircare,4,349,Easy to use and the product feels gentle.,Retail
+S061,GlowCare,Vitamin C Serum,Skincare,2,499,The product feels sticky and did not meet my expectations.,Online
+S062,PureLeaf,Gentle Face Wash,Skincare,5,249,I am satisfied with the quality and would recommend it.,Marketplace
+S063,DermaNest,Daily Sunscreen SPF 50,Skincare,5,399,Works well for my routine and feels comfortable on my skin.,Retail
+S064,RootRevive,Herbal Hair Oil,Haircare,4,299,Good quality for the price and the packaging is neat.,Online
+S065,SilkDrop,Repair Shampoo,Haircare,1,349,Poor results and the product caused irritation for me.,Marketplace
+S066,GlowCare,Vitamin C Serum,Skincare,2,499,Too expensive for the results. The texture feels unpleasant.,Retail
+S067,PureLeaf,Gentle Face Wash,Skincare,3,249,It is an average product. I need more time to judge the results.,Online
+S068,DermaNest,Daily Sunscreen SPF 50,Skincare,4,399,Easy to use and the product feels gentle.,Marketplace
+S069,RootRevive,Herbal Hair Oil,Haircare,2,299,The product feels sticky and did not meet my expectations.,Retail
+S070,SilkDrop,Repair Shampoo,Haircare,5,349,I am satisfied with the quality and would recommend it.,Online
